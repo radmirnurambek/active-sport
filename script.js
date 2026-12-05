@@ -1,15 +1,15 @@
-/* ===== Mobile Republic — Active Sport landing ===== */
+/* ===== Mobile Republic — Universal Multi-Page Engine ===== */
 (function () {
   'use strict';
 
   var TG_USER = 'Mobilerepublic_menager';
   var LS_KEY = 'mr_lang';
 
-  /* ---------- Переводы ---------- */
-  var I18N = {
+  /* ---------- Переводы по умолчанию (для главной страницы Active Sport) ---------- */
+  var DEFAULT_I18N = {
     ru: {
       meta_title: 'Смарт-часы Mobile Republic Active Sport — 650 000 сум',
-      tg_msg: 'Здравствуйте, хочу купить Active Sport',
+      tg_msg: 'Здравствуйте! Хочу заказать часы Active Sport (650 000 сум)',
       order_short: 'Заказать',
       badge: 'ХИТ ПРОДАЖ • БЕСПЛАТНАЯ ДОСТАВКА',
       h1: 'Смарт-часы Mobile Republic Active Sport',
@@ -18,6 +18,7 @@
       new_price: '650 000 сум',
       save: '−85 000 сум',
       cta_hero: 'Заказать в Telegram',
+      cta_uzum: 'Купить в рассрочку на Uzum Market',
       cta_note: 'Без предоплаты • Оплата при получении • Бесплатная доставка по всему Узбекистану',
 
       trust_title: 'Покупаете без риска',
@@ -77,7 +78,7 @@
 
     uz: {
       meta_title: 'Mobile Republic Active Sport smart-soati — 650 000 so‘m',
-      tg_msg: 'Assalomu alaykum, Active Sport soatini sotib olmoqchiman',
+      tg_msg: 'Assalomu alaykum! Active Sport soatini buyurtma qilmoqchiman (650 000 so\'m)',
       order_short: 'Buyurtma',
       badge: 'XIT SAVDO • BEPUL YETKAZIB BERISH',
       h1: 'Mobile Republic Active Sport smart-soati',
@@ -86,6 +87,7 @@
       new_price: '650 000 so‘m',
       save: '−85 000 so‘m',
       cta_hero: 'Telegram orqali buyurtma berish',
+      cta_uzum: 'Uzum Market’da bo‘lib to‘lashga olish',
       cta_note: 'Oldindan to‘lovsiz • Qabul qilganda to‘lov • O‘zbekiston bo‘ylab bepul yetkazib berish',
 
       trust_title: 'Xavfsiz xarid qiling',
@@ -144,22 +146,81 @@
     }
   };
 
+  var CFG = window.PAGE_CONFIG || {
+    model: 'activesport',
+    price: 650000,
+    uzumUrl: 'https://uzum.uz',
+    hasColorPicker: false,
+    i18n: DEFAULT_I18N
+  };
+
+  var I18N = CFG.i18n || DEFAULT_I18N;
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
   var lang = 'ru';
+  var selectedColor = 'gray';
   try { lang = localStorage.getItem(LS_KEY) || 'ru'; } catch (e) {}
   if (!I18N[lang]) lang = 'ru';
 
-  function t(key) { return (I18N[lang] && I18N[lang][key]) || I18N.ru[key] || ''; }
+  function t(key) { return (I18N[lang] && I18N[lang][key]) || (I18N.ru && I18N.ru[key]) || ''; }
 
-  /* ---------- Ссылки на Telegram ---------- */
-  function tgUrl() {
-    return 'https://t.me/' + TG_USER + '?text=' + encodeURIComponent(t('tg_msg'));
+  /* ---------- Ссылки на Telegram (с учётом языка и цвета для ChatPlace) ---------- */
+  function buildTgMessage() {
+    if (CFG.hasColorPicker && CFG.colors && CFG.colors[selectedColor]) {
+      var colorLabel = CFG.colors[selectedColor][lang] || CFG.colors[selectedColor].ru;
+      var tpl = t('tg_msg_tpl') || t('tg_msg');
+      return tpl.replace('{color}', colorLabel);
+    }
+    return t('tg_msg');
   }
+
+  function tgUrl() {
+    return 'https://t.me/' + TG_USER + '?text=' + encodeURIComponent(buildTgMessage());
+  }
+
   function updateOrderLinks() {
     var url = tgUrl();
     $$('[data-order]').forEach(function (a) { a.setAttribute('href', url); });
+    if (CFG.uzumUrl) {
+      $$('[data-uzum]').forEach(function (a) { a.setAttribute('href', CFG.uzumUrl); });
+    }
+  }
+
+  /* ---------- Выбор цвета (для TitanSport) ---------- */
+  function applyColor(nextColor) {
+    if (!CFG.hasColorPicker || !CFG.colors || !CFG.colors[nextColor]) return;
+    selectedColor = nextColor;
+    var info = CFG.colors[selectedColor];
+
+    var btnGray = $('#btnColorGray');
+    var btnBlack = $('#btnColorBlack');
+    if (btnGray && btnBlack) {
+      btnGray.style.borderColor = selectedColor === 'gray' ? '#22c55e' : '#27272a';
+      btnGray.style.color = selectedColor === 'gray' ? '#ffffff' : '#a1a1aa';
+      btnBlack.style.borderColor = selectedColor === 'black' ? '#22c55e' : '#27272a';
+      btnBlack.style.color = selectedColor === 'black' ? '#ffffff' : '#a1a1aa';
+    }
+
+    var heroImg = $('#heroWatchImg');
+    if (heroImg && info.img) {
+      var box = heroImg.closest('.media-box');
+      if (box) {
+        box.classList.remove('is-missing');
+        var oldPh = $('.media-ph', box);
+        if (oldPh) oldPh.remove();
+      }
+      heroImg.setAttribute('data-media', info.img);
+      heroImg.src = info.img;
+    }
+
+    updateOrderLinks();
+  }
+
+  if (CFG.hasColorPicker) {
+    var bG = $('#btnColorGray'), bB = $('#btnColorBlack');
+    if (bG) bG.addEventListener('click', function () { applyColor('gray'); });
+    if (bB) bB.addEventListener('click', function () { applyColor('black'); });
   }
 
   /* ---------- Применение языка ---------- */
@@ -183,7 +244,6 @@
 
     updateSoundLabel();
     updateOrderLinks();
-    // Пересчитать высоту открытых ответов FAQ
     $$('.faq-item.is-open .faq-a').forEach(function (a) { a.style.maxHeight = a.scrollHeight + 'px'; });
   }
 
@@ -191,12 +251,29 @@
     b.addEventListener('click', function () { applyLang(b.getAttribute('data-lang')); });
   });
 
-  /* ---------- Трекинг кликов (5 кнопок заказа) ---------- */
+  /* ---------- Трекинг кликов (Telegram = Lead, Uzum = InitiateCheckout) ---------- */
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('[data-order]');
-    if (!a) return;
-    a.setAttribute('href', tgUrl());
-    if (typeof fbq === 'function') { fbq('track', 'Lead'); }
+    var tgBtn = e.target.closest && e.target.closest('[data-order]');
+    if (tgBtn) {
+      tgBtn.setAttribute('href', tgUrl());
+      if (typeof fbq === 'function') {
+        fbq('track', 'Lead', {
+          content_name: CFG.model + (CFG.hasColorPicker ? '_' + selectedColor : '') + '_' + lang,
+          value: CFG.price || 650000,
+          currency: 'UZS'
+        });
+      }
+      return;
+    }
+
+    var uzumBtn = e.target.closest && e.target.closest('[data-uzum]');
+    if (uzumBtn && typeof fbq === 'function') {
+      fbq('track', 'InitiateCheckout', {
+        content_name: CFG.model + '_uzum_' + lang,
+        value: CFG.price || 650000,
+        currency: 'UZS'
+      });
+    }
   });
 
   /* ---------- Плейсхолдеры для отсутствующих медиа ---------- */
@@ -240,7 +317,6 @@
     video.addEventListener('error', function () { showPlaceholder(video); });
     if (video.error || video.networkState === 3) showPlaceholder(video);
 
-    // Воспроизводим только когда видео в зоне видимости (экономим трафик и батарею)
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (entries) {
         entries.forEach(function (en) {
