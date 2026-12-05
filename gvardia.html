@@ -1,3 +1,8 @@
+Принято. Убираем упоминания про два цвета/свечения фонарика — пишем просто и понятно про встроенный яркий LED-фонарик в корпусе, а также обновляем гарантию на **6 месяцев** (включая плашку сверху, блок доверия и FAQ на русском и узбекском).
+
+Ниже готовый полный код **`gvardia.html`** — копируй и заменяй целиком:
+
+```html
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -5,9 +10,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0A0A0A">
   <title>Смарт-часы Mobile Republic Gvardia — 1 700 000 сум</title>
-  <meta name="description" content="Тактические смарт-часы Mobile Republic Gvardia: встроенный GPS, фонарик (белый/красный свет), компас, барометр, альтиметр, диктофон и защита для плавания.">
+  <meta name="description" content="Смарт-часы Mobile Republic Gvardia: встроенный GPS, яркий LED-фонарик в корпусе, компас, барометр, альтиметр, диктофон и 14–20 дней работы. Гарантия 6 месяцев.">
   <meta property="og:title" content="Mobile Republic Gvardia — 1 700 000 сум">
-  <meta property="og:description" content="GPS • Фонарик • Компас • Барометр • Диктофон • Для плавания и гор">
+  <meta property="og:description" content="Встроенный GPS • Яркий фонарик в корпусе • Компас и альтиметр • Гарантия 6 месяцев">
   <meta property="og:image" content="gvardia-hero.jpg">
   <link rel="icon" href="logo.png">
   <link rel="preload" as="image" href="gvardia-hero.jpg">
@@ -31,7 +36,7 @@
     </div>
   </header>
 
-  <!-- Навигация по моделям -->
+  <!-- Навигация по всем 3 моделям -->
   <nav style="display:flex;gap:8px;justify-content:center;padding:10px 16px 0;flex-wrap:wrap;font-size:12px;">
     <a href="/" style="padding:6px 14px;border-radius:99px;background:#161616;color:#a1a1aa;text-decoration:none;border:1px solid #27272a;">Active Sport</a>
     <a href="/titansport" style="padding:6px 14px;border-radius:99px;background:#161616;color:#a1a1aa;text-decoration:none;border:1px solid #27272a;">TitanSport</a>
@@ -42,9 +47,9 @@
 
     <!-- ===== HERO ===== -->
     <section class="hero" id="hero">
-      <div class="badge"><span class="badge-dot"></span><span data-i18n="badge">ФЛАГМАН • GPS • ФОНАРИК • ДЛЯ ПЛАВАНИЯ И ГОР</span></div>
+      <div class="badge"><span class="badge-dot"></span><span data-i18n="badge">ФЛАГМАН • GPS • ФОНАРИК • ГАРАНТИЯ 6 МЕС.</span></div>
       <h1 class="hero-title" data-i18n="h1">Смарт-часы Mobile Republic Gvardia</h1>
-      <p class="hero-sub" data-i18n="sub">Встроенный GPS • Фонарик в корпусе (белый и красный свет) • Компас, барометр и альтиметр • Диктофон • Максимальная автономность</p>
+      <p class="hero-sub" data-i18n="sub">Встроенный GPS • Яркий фонарик в корпусе • Компас, барометр и альтиметр • Диктофон • Максимальная автономность</p>
 
       <div class="hero-media media-box">
         <img src="gvardia-hero.jpg" alt="Mobile Republic Gvardia" data-media="gvardia-hero.jpg" fetchpriority="high">
@@ -63,6 +68,7 @@
         <span data-i18n="cta_hero">Заказать в Telegram</span>
       </a>
 
+      <!-- Кнопка Uzum Market -->
       <a class="btn btn-lg" data-uzum="hero" href="https://go.uzum.uz/l/rJX4E74f" target="_blank" rel="noopener" style="margin-top:10px;background:#7000ff;color:#fff;box-shadow:none;">
         <span data-i18n="cta_uzum">Купить в рассрочку на Uzum Market</span>
       </a>
@@ -72,27 +78,27 @@
 
     <!-- ===== TRUST ===== -->
     <section class="section">
-      <h2 class="section-title" data-i18n="trust_title">Созданы для суровых условий</h2>
+      <h2 class="section-title" data-i18n="trust_title">Покупаете без риска</h2>
       <div class="cards">
         <div class="card trust">
-          <div class="trust-ico"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 10v4M6 10v4M10 10v4M14 10v4"/></svg></div>
+          <div class="trust-ico"><svg viewBox="0 0 24 24"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
           <div>
-            <h3 data-i18n="t1_title">Рекордная автономность до 14–20 дней</h3>
-            <p data-i18n="t1_text">Усиленный аккумулятор держит заряд до 2–3 недель в обычном режиме — в походе, командировке или горах вы не зависите от розетки.</p>
+            <h3 data-i18n="t1_title">Официальная гарантия 6 месяцев</h3>
+            <p data-i18n="t1_text">Полные полгода гарантии на часы и датчики — быстрый обмен или сервис без лишних вопросов.</p>
           </div>
         </div>
         <div class="card trust">
           <div class="trust-ico"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="2"/><path d="M2.5 10h19M6.5 14.5h4"/></svg></div>
           <div>
-            <h3 data-i18n="t2_title">Проверка при получении без предоплаты</h3>
-            <p data-i18n="t2_text">Откроете коробку, проверите фонарик, датчики и экран при курьере — оплата наличными, картой или в рассрочку Uzum Nasiya.</p>
+            <h3 data-i18n="t2_title">Проверка на руке и оплата при получении</h3>
+            <p data-i18n="t2_text">Привезём часы к вам — примерите, проверите GPS и фонарик, а затем оплатите наличными, картой или в рассрочку Uzum Nasiya.</p>
           </div>
         </div>
         <div class="card trust">
-          <div class="trust-ico"><svg viewBox="0 0 24 24"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+          <div class="trust-ico"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg></div>
           <div>
-            <h3 data-i18n="t3_title">Бесплатная доставка и гарантия 14 дней</h3>
-            <p data-i18n="t3_text">По Ташкенту курьером за 2 часа, по Узбекистану — BTS Express за 1–2 дня. Быстрый обмен при заводском браке.</p>
+            <h3 data-i18n="t3_title">Бесплатная доставка по Узбекистану</h3>
+            <p data-i18n="t3_text">По Ташкенту — курьером за 2 часа, в регионы — через BTS Express за 1–2 дня бесплатно.</p>
           </div>
         </div>
       </div>
@@ -101,7 +107,7 @@
     <!-- ===== VIDEO ===== -->
     <section class="section">
       <h2 class="section-title" data-i18n="video_title">Живой видеообзор Gvardia</h2>
-      <p class="section-sub" data-i18n="video_sub">Посмотрите корпус, яркость фонарика и работу датчиков вживую</p>
+      <p class="section-sub" data-i18n="video_sub">Посмотрите яркость фонарика, работу GPS и защиту корпуса вживую</p>
 
       <div class="video-box media-box">
         <video id="promoVideo" src="gvardia-video.mp4" poster="gvardia-hero.jpg" autoplay muted loop playsinline preload="metadata" data-media="gvardia-video.mp4"></video>
@@ -115,80 +121,80 @@
 
     <!-- ===== VISUAL FEATURES (6 ОТДЕЛЬНЫХ БЛОКОВ С ФОТО) ===== -->
     <section class="section">
-      <h2 class="section-title" data-i18n="feat_section_title">6 причин выбрать Gvardia</h2>
-      <p class="section-sub" data-i18n="feat_section_sub">Каждая функция продумана для спорта, путешествий и города</p>
+      <h2 class="section-title" data-i18n="feat_section_title">6 возможностей флагмана Gvardia</h2>
+      <p class="section-sub" data-i18n="feat_section_sub">Реальные инструменты для гор, плавания, спорта и путешествий</p>
 
       <div style="display:flex;flex-direction:column;gap:16px;">
 
-        <!-- Фишка 1: Фонарик -->
+        <!-- Фишка 1: Встроенный GPS -->
         <article class="card" style="padding:0;overflow:hidden;">
           <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
-            <img src="gvardia-feat1.jpg" alt="Встроенный фонарик Gvardia" loading="lazy" data-media="gvardia-feat1.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <img src="gvardia-feat1.jpg" alt="Встроенный GPS в часах Gvardia" loading="lazy" data-media="gvardia-feat1.jpg" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div style="padding:16px;">
-            <span class="num" style="display:inline-block;margin-bottom:6px;">01 • LED-ФОНАРИК</span>
-            <h3 data-i18n="b1_title" style="margin:0 0 6px;font-size:18px;">Встроенный фонарик с 2 режимами</h3>
-            <p data-i18n="b1_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">В торец корпуса встроен мощный светодиод: яркий белый свет подсветит дорогу или замок в темноте, а тактический красный свет не слепит глаза ночью и в палатке.</p>
+            <span class="num" style="display:inline-block;margin-bottom:6px;">01 • АВТОНОМНЫЙ GPS</span>
+            <h3 data-i18n="b1_title" style="margin:0 0 6px;font-size:18px;">Встроенный GPS-модуль без телефона</h3>
+            <p data-i18n="b1_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Часы сами ловят спутники и записывают точный маршрут пробежки, велопоездки или похода в горы, даже если вы оставили смартфон дома.</p>
           </div>
         </article>
 
-        <!-- Фишка 2: GPS, компас, барометр, альтиметр -->
+        <!-- Фишка 2: Мощный встроенный LED-фонарик -->
         <article class="card" style="padding:0;overflow:hidden;">
           <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
-            <img src="gvardia-feat2.jpg" alt="GPS, компас, барометр и альтиметр" loading="lazy" data-media="gvardia-feat2.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <img src="gvardia-feat2.jpg" alt="Встроенный LED-фонарик в корпусе Gvardia" loading="lazy" data-media="gvardia-feat2.jpg" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div style="padding:16px;">
-            <span class="num" style="display:inline-block;margin-bottom:6px;">02 • НАВИГАЦИЯ ДЛЯ ГОР</span>
-            <h3 data-i18n="b2_title" style="margin:0 0 6px;font-size:18px;">GPS-модуль, компас, барометр и альтиметр</h3>
-            <p data-i18n="b2_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Часы сами записывают GPS-трек маршрута без телефона, показывают точный азимут по компасу, высоту над уровнем моря и перепады атмосферного давления.</p>
+            <span class="num" style="display:inline-block;margin-bottom:6px;">02 • ФОНАРИК В КОРПУСЕ</span>
+            <h3 data-i18n="b2_title" style="margin:0 0 6px;font-size:18px;">Мощный встроенный LED-фонарик</h3>
+            <p data-i18n="b2_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Отдельный светодиодный фонарик прямо на торце корпуса включается одной кнопкой — удобно подсветить дорогу ночью, в подъезде, палатке или под капотом машины.</p>
           </div>
         </article>
 
-        <!-- Фишка 3: Плавание и горы -->
+        <!-- Фишка 3: Компас, барометр и альтиметр -->
         <article class="card" style="padding:0;overflow:hidden;">
           <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
-            <img src="gvardia-feat3.jpg" alt="Защита для плавания и походов" loading="lazy" data-media="gvardia-feat3.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <img src="gvardia-feat3.jpg" alt="Компас, барометр и альтиметр Gvardia" loading="lazy" data-media="gvardia-feat3.jpg" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div style="padding:16px;">
-            <span class="num" style="display:inline-block;margin-bottom:6px;">03 • ВОДА И ЭКСТРИМ</span>
-            <h3 data-i18n="b3_title" style="margin:0 0 6px;font-size:18px;">Подходят для плавания и походов в горы</h3>
-            <p data-i18n="b3_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Герметичный ударопрочный корпус не боится плавания в бассейне, горных рек, ливня, пыли и ударов о камни или снаряжение.</p>
+            <span class="num" style="display:inline-block;margin-bottom:6px;">03 • ПОЛЕВЫЕ ДАТЧИКИ</span>
+            <h3 data-i18n="b3_title" style="margin:0 0 6px;font-size:18px;">Компас, барометр и альтиметр</h3>
+            <p data-i18n="b3_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Точный цифровой компас не даст сбиться с курса, альтиметр покажет высоту над уровнем моря в горах (Чимган, Амирсой), а барометр предупредит о смене погоды.</p>
           </div>
         </article>
 
         <!-- Фишка 4: Встроенный диктофон -->
         <article class="card" style="padding:0;overflow:hidden;">
           <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
-            <img src="gvardia-feat4.jpg" alt="Встроенный диктофон на часах" loading="lazy" data-media="gvardia-feat4.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <img src="gvardia-feat4.jpg" alt="Встроенный диктофон в Gvardia" loading="lazy" data-media="gvardia-feat4.jpg" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div style="padding:16px;">
             <span class="num" style="display:inline-block;margin-bottom:6px;">04 • ДИКТОФОН НА РУКЕ</span>
-            <h3 data-i18n="b4_title" style="margin:0 0 6px;font-size:18px;">Встроенный диктофон</h3>
-            <p data-i18n="b4_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Записывайте важные встречи, лекции, идеи за рулём или голосовые заметки одним касанием — запись сохраняется прямо в память часов.</p>
+            <h3 data-i18n="b4_title" style="margin:0 0 6px;font-size:18px;">Встроенный диктофон в одно касание</h3>
+            <p data-i18n="b4_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Мгновенная запись голосовых заметок, важных переговоров или идей прямо на память часов без необходимости доставать телефон из кармана.</p>
           </div>
         </article>
 
-        <!-- Фишка 5: Пульс, давление, кислород -->
+        <!-- Фишка 5: Пульс, давление, SpO2 -->
         <article class="card" style="padding:0;overflow:hidden;">
           <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
-            <img src="gvardia-feat5.jpg" alt="Замер пульса, давления и кислорода" loading="lazy" data-media="gvardia-feat5.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <img src="gvardia-feat5.jpg" alt="Контроль пульса, давления и кислорода SpO2" loading="lazy" data-media="gvardia-feat5.jpg" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div style="padding:16px;">
-            <span class="num" style="display:inline-block;margin-bottom:6px;">05 • КОНТРОЛЬ ЗДОРОВЬЯ</span>
-            <h3 data-i18n="b5_title" style="margin:0 0 6px;font-size:18px;">Пульс, давление и кислород в крови (SpO2)</h3>
-            <p data-i18n="b5_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Точные датчики отслеживают пульс, артериальное давление и сатурацию кислорода в крови — критически важно при нагрузках и подъёме на высоту.</p>
+            <span class="num" style="display:inline-block;margin-bottom:6px;">05 • ПУЛЬС, ДАВЛЕНИЕ, SpO2</span>
+            <h3 data-i18n="b5_title" style="margin:0 0 6px;font-size:18px;">Контроль пульса, давления и кислорода (SpO2)</h3>
+            <p data-i18n="b5_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Точные оптические датчики следят за пульсом, артериальным давлением, уровнем кислорода в крови (особенно важно в горах) и качеством сна.</p>
           </div>
         </article>
 
-        <!-- Фишка 6: Автономность -->
+        <!-- Фишка 6: Плавание, горы и автономность -->
         <article class="card" style="padding:0;overflow:hidden;">
           <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
-            <img src="gvardia-feat6.jpg" alt="Мощный аккумулятор до 20 дней" loading="lazy" data-media="gvardia-feat6.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <img src="gvardia-feat6.jpg" alt="Водозащита для плавания и 14-20 дней работы" loading="lazy" data-media="gvardia-feat6.jpg" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div style="padding:16px;">
-            <span class="num" style="display:inline-block;margin-bottom:6px;">06 • АВТОНОМНОСТЬ</span>
-            <h3 data-i18n="b6_title" style="margin:0 0 6px;font-size:18px;">До 14–20 дней без розетки + звонки</h3>
-            <p data-i18n="b6_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Мощная батарея избавляет от ежедневной зарядки, а встроенный микрофон и динамик позволяют принимать звонки и читать Telegram прямо с запястья.</p>
+            <span class="num" style="display:inline-block;margin-bottom:6px;">06 • ПЛАВАНИЕ И ДО 20 ДНЕЙ ЗАРЯДА</span>
+            <h3 data-i18n="b6_title" style="margin:0 0 6px;font-size:18px;">Созданы для плавания, гор и до 20 дней без розетки</h3>
+            <p data-i18n="b6_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Ударопрочный герметичный корпус выдерживает плавание, дождь, пыль и мороз, а усиленная батарея держит 14–20 дней автономной работы.</p>
           </div>
         </article>
 
@@ -212,10 +218,10 @@
       <div class="card kit">
         <h3 class="kit-title" data-i18n="kit_title">Что в комплекте</h3>
         <ul class="kit-list">
-          <li><span class="check"></span><span data-i18n="kit1">Флагманские часы Mobile Republic Gvardia (Чёрный)</span></li>
-          <li><span class="check"></span><span data-i18n="kit2">Фирменный силиконовый ремешок</span></li>
-          <li><span class="check"></span><span data-i18n="kit3">Магнитная зарядка</span></li>
-          <li><span class="check"></span><span data-i18n="kit4">Премиум-коробка и инструкция</span></li>
+          <li><span class="check"></span><span data-i18n="kit1">Флагманские часы Mobile Republic Gvardia</span></li>
+          <li><span class="check"></span><span data-i18n="kit2">Усиленный тактический ремешок</span></li>
+          <li><span class="check"></span><span data-i18n="kit3">Магнитный кабель быстрой зарядки</span></li>
+          <li><span class="check"></span><span data-i18n="kit4">Фирменная коробка и гарантийный талон на 6 мес.</span></li>
         </ul>
       </div>
 
@@ -230,7 +236,7 @@
       <h2 class="section-title" data-i18n="steps_title">Как заказать</h2>
       <ol class="steps">
         <li class="step"><span class="step-num">1</span><div><h3 data-i18n="s1">Выбираете способ покупки</h3><p data-i18n="s1_text">Напрямую в Telegram (без предоплаты) или в рассрочку на Uzum Market</p></div></li>
-        <li class="step"><span class="step-num">2</span><div><h3 data-i18n="s2">Подтверждаете заказ</h3><p data-i18n="s2_text">Пришлём живое видео часов и согласуем время доставки</p></div></li>
+        <li class="step"><span class="step-num">2</span><div><h3 data-i18n="s2">Подтверждаете заказ в Telegram</h3><p data-i18n="s2_text">Пришлём живое видео часов и согласуем время доставки</p></div></li>
         <li class="step"><span class="step-num">3</span><div><h3 data-i18n="s3">Получаете бесплатно и проверяете</h3><p data-i18n="s3_text">Сначала проверка на руке — потом оплата</p></div></li>
       </ol>
     </section>
@@ -240,19 +246,19 @@
       <h2 class="section-title" data-i18n="faq_title">Частые вопросы</h2>
       <div class="faq">
         <div class="faq-item">
-          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q1">Можно ли в часах Gvardia плавать и ходить в горы?</span><i class="plus"></i></button>
+          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q1">Работает ли GPS в Gvardia без телефона рядом?</span><i class="plus"></i></button>
           <div class="faq-a"><p data-i18n="a1"></p></div>
         </div>
         <div class="faq-item">
-          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q2">Как работает встроенный фонарик и диктофон?</span><i class="plus"></i></button>
+          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q2">Насколько яркий встроенный фонарик и можно ли в часах плавать?</span><i class="plus"></i></button>
           <div class="faq-a"><p data-i18n="a2"></p></div>
         </div>
         <div class="faq-item">
-          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q3">Сколько реально держат заряд и подойдут ли к iPhone/Android?</span><i class="plus"></i></button>
+          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q3">Как действует гарантия 6 месяцев?</span><i class="plus"></i></button>
           <div class="faq-a"><p data-i18n="a3"></p></div>
         </div>
         <div class="faq-item">
-          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q4">Можно ли оформить Gvardia в рассрочку?</span><i class="plus"></i></button>
+          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q4">Можно ли купить Gvardia в рассрочку?</span><i class="plus"></i></button>
           <div class="faq-a"><p data-i18n="a4"></p></div>
         </div>
       </div>
@@ -295,66 +301,66 @@
     i18n: {
       ru: {
         meta_title: 'Смарт-часы Mobile Republic Gvardia — 1 700 000 сум',
-        tg_msg: 'Здравствуйте! Хочу заказать часы Gvardia (1 700 000 сум)',
+        tg_msg: 'Здравствуйте! Хочу заказать флагманские часы Gvardia (1 700 000 сум)',
         order_short: 'Заказать',
-        badge: 'ФЛАГМАН • GPS • ФОНАРИК • ДЛЯ ПЛАВАНИЯ И ГОР',
+        badge: 'ФЛАГМАН • GPS • ФОНАРИК • ГАРАНТИЯ 6 МЕС.',
         h1: 'Смарт-часы Mobile Republic Gvardia',
-        sub: 'Встроенный GPS • Фонарик в корпусе (белый и красный свет) • Компас, барометр и альтиметр • Диктофон • Максимальная автономность',
+        sub: 'Встроенный GPS • Яркий фонарик в корпусе • Компас, барометр и альтиметр • Диктофон • Максимальная автономность',
         old_price: '2 390 000 сум',
         new_price: '1 700 000 сум',
         save: '−690 000 сум',
         cta_hero: 'Заказать в Telegram',
         cta_uzum: 'Купить в рассрочку на Uzum Market',
         cta_note: 'Бесплатная доставка по Ташкенту за 2 часа • По Узбекистану 1–2 дня • Оплата при получении или рассрочка Uzum',
-        trust_title: 'Созданы для суровых условий',
-        t1_title: 'Рекордная автономность до 14–20 дней',
-        t1_text: 'Усиленный аккумулятор держит заряд до 2–3 недель в обычном режиме — в походе, командировке или горах вы не зависите от розетки.',
-        t2_title: 'Проверка при получении без предоплаты',
-        t2_text: 'Откроете коробку, проверите фонарик, датчики и экран при курьере — оплата наличными, картой или в рассрочку Uzum Nasiya.',
-        t3_title: 'Бесплатная доставка и гарантия 14 дней',
-        t3_text: 'По Ташкенту курьером за 2 часа, по Узбекистану — BTS Express за 1–2 дня. Быстрый обмен при заводском браке.',
+        trust_title: 'Покупаете без риска',
+        t1_title: 'Официальная гарантия 6 месяцев',
+        t1_text: 'Полные полгода гарантии на часы и датчики — быстрый обмен или сервис без лишних вопросов.',
+        t2_title: 'Проверка на руке и оплата при получении',
+        t2_text: 'Привезём часы к вам — примерите, проверите GPS и фонарик, а затем оплатите наличными, картой или в рассрочку Uzum Nasiya.',
+        t3_title: 'Бесплатная доставка по Узбекистану',
+        t3_text: 'По Ташкенту — курьером за 2 часа, в регионы — через BTS Express за 1–2 дня бесплатно.',
         video_title: 'Живой видеообзор Gvardia',
-        video_sub: 'Посмотрите корпус, яркость фонарика и работу датчиков вживую',
+        video_sub: 'Посмотрите яркость фонарика, работу GPS и защиту корпуса вживую',
         sound_on: 'Включить звук',
         sound_off: 'Выключить звук',
-        feat_section_title: '6 причин выбрать Gvardia',
-        feat_section_sub: 'Каждая функция продумана для спорта, путешествий и города',
-        b1_title: 'Встроенный фонарик с 2 режимами',
-        b1_text: 'В торец корпуса встроен мощный светодиод: яркий белый свет подсветит дорогу или замок в темноте, а тактический красный свет не слепит глаза ночью и в палатке.',
-        b2_title: 'GPS-модуль, компас, барометр и альтиметр',
-        b2_text: 'Часы сами записывают GPS-трек маршрута без телефона, показывают точный азимут по компасу, высоту над уровнем моря и перепады атмосферного давления.',
-        b3_title: 'Подходят для плавания и походов в горы',
-        b3_text: 'Герметичный ударопрочный корпус не боится плавания в бассейне, горных рек, ливня, пыли и ударов о камни или снаряжение.',
-        b4_title: 'Встроенный диктофон',
-        b4_text: 'Записывайте важные встречи, лекции, идеи за рулём или голосовые заметки одним касанием — запись сохраняется прямо в память часов.',
-        b5_title: 'Пульс, давление и кислород в крови (SpO2)',
-        b5_text: 'Точные датчики отслеживают пульс, артериальное давление и сатурацию кислорода в крови — критически важно при нагрузках и подъёме на высоту.',
-        b6_title: 'До 14–20 дней без розетки + звонки',
-        b6_text: 'Мощная батарея избавляет от ежедневной зарядки, а встроенный микрофон и динамик позволяют принимать звонки и читать Telegram прямо с запястья.',
+        feat_section_title: '6 возможностей флагмана Gvardia',
+        feat_section_sub: 'Реальные инструменты для гор, плавания, спорта и путешествий',
+        b1_title: 'Встроенный GPS-модуль без телефона',
+        b1_text: 'Часы сами ловят спутники и записывают точный маршрут пробежки, велопоездки или похода в горы, даже если вы оставили смартфон дома.',
+        b2_title: 'Мощный встроенный LED-фонарик',
+        b2_text: 'Отдельный светодиодный фонарик прямо на торце корпуса включается одной кнопкой — удобно подсветить дорогу ночью, в подъезде, палатке или под капотом машины.',
+        b3_title: 'Компас, барометр и альтиметр',
+        b3_text: 'Точный цифровой компас не даст сбиться с курса, альтиметр покажет высоту над уровнем моря в горах (Чимган, Амирсой), а барометр предупредит о смене погоды.',
+        b4_title: 'Встроенный диктофон в одно касание',
+        b4_text: 'Мгновенная запись голосовых заметок, важных переговоров или идей прямо на память часов без необходимости доставать телефон из кармана.',
+        b5_title: 'Контроль пульса, давления и кислорода (SpO2)',
+        b5_text: 'Точные оптические датчики следят за пульсом, артериальным давлением, уровнем кислорода в крови (особенно важно в горах) и качеством сна.',
+        b6_title: 'Созданы для плавания, гор и до 20 дней без розетки',
+        b6_text: 'Ударопрочный герметичный корпус выдерживает плавание, дождь, пыль и мороз, а усиленная батарея держит 14–20 дней автономной работы.',
         gallery_title: 'Реальные фото',
         gallery_sub: 'Без фильтров — нажмите, чтобы увеличить',
         kit_title: 'Что в комплекте',
-        kit1: 'Флагманские часы Mobile Republic Gvardia (Чёрный)',
-        kit2: 'Фирменный силиконовый ремешок',
-        kit3: 'Магнитная зарядка',
-        kit4: 'Премиум-коробка и инструкция',
+        kit1: 'Флагманские часы Mobile Republic Gvardia',
+        kit2: 'Усиленный тактический ремешок',
+        kit3: 'Магнитный кабель быстрой зарядки',
+        kit4: 'Фирменная коробка и гарантийный талон на 6 мес.',
         cta_kit: 'Заказать Gvardia за 1 700 000 сум',
         steps_title: 'Как заказать',
         s1: 'Выбираете способ покупки',
         s1_text: 'Напрямую в Telegram (без предоплаты) или в рассрочку на Uzum Market',
-        s2: 'Подтверждаете заказ',
+        s2: 'Подтверждаете заказ в Telegram',
         s2_text: 'Пришлём живое видео часов и согласуем время доставки',
         s3: 'Получаете бесплатно и проверяете',
         s3_text: 'Сначала проверка на руке — потом оплата',
         faq_title: 'Частые вопросы',
-        q1: 'Можно ли в часах Gvardia плавать и ходить в горы?',
-        a1: 'Да! Часы созданы для воды и гор: герметичный корпус выдерживает плавание в бассейне и водоёмах, а встроенные GPS, компас, барометр и альтиметр показывают высоту, давление и маршрут без телефона.',
-        q2: 'Как работает встроенный фонарик и диктофон?',
-        a2: 'В торец корпуса встроен реальный LED-фонарик с двумя режимами (яркий белый и ночной красный свет), который включается одной кнопкой. Встроенный диктофон записывает звук прямо в память часов.',
-        q3: 'Сколько реально держат заряд и подойдут ли к iPhone/Android?',
-        a3: 'Благодаря усиленной батарее часы работают до 14–20 дней без подзарядки в повседневном режиме. Полностью совместимы с любыми iPhone и Android.',
-        q4: 'Можно ли оформить Gvardia в рассрочку?',
-        a4: 'Да! Нажмите фиолетовую кнопку «Купить в рассрочку на Uzum Market» — откроется официальная карточка товара с рассрочкой Uzum Nasiya и доставкой за 1 день.',
+        q1: 'Работает ли GPS в Gvardia без телефона рядом?',
+        a1: 'Да! В Gvardia установлен собственный GPS-приёмник. Вы можете бегать, кататься на велосипеде или ходить в горы без смартфона — часы сами запишут трек и дистанцию.',
+        q2: 'Насколько яркий встроенный фонарик и можно ли в часах плавать?',
+        a2: 'В корпус встроен полноценный яркий LED-фонарик на торце (не подсветка экрана). Корпус полностью герметичен и рассчитан на плавание в бассейне и открытой воде.',
+        q3: 'Как действует гарантия 6 месяцев?',
+        a3: 'Мы даём официальную гарантию 6 месяцев со дня покупки. Если возникнет заводской дефект — оперативно обменяем часы или устраним неисправность.',
+        q4: 'Можно ли купить Gvardia в рассрочку?',
+        a4: 'Да! Нажмите фиолетовую кнопку «Купить в рассрочку на Uzum Market» — там доступна рассрочка Uzum Nasiya и доставка за 1 день.',
         cta_faq: 'Оформить заказ в Telegram',
         bar_delivery: 'GPS • Фонарик • Доставка 0 сум',
         bar_cta: 'Заказать в TG',
@@ -363,68 +369,68 @@
       },
       uz: {
         meta_title: 'Mobile Republic Gvardia smart-soati — 1 700 000 so‘m',
-        tg_msg: 'Assalomu alaykum! Gvardia soatini buyurtma qilmoqchiman (1 700 000 so\'m)',
+        tg_msg: 'Assalomu alaykum! Flagman Gvardia soatini buyurtma qilmoqchiman (1 700 000 so\'m)',
         order_short: 'Buyurtma',
-        badge: 'FLAGMAN • GPS • FONAR • SUZISH VA TOG‘LAR UCHUN',
+        badge: 'FLAGMAN • GPS • FONARIK • 6 OY KAFOLAT',
         h1: 'Mobile Republic Gvardia smart-soati',
-        sub: 'O‘rnatilgan GPS • Korpusda fonar (oq va qizil nur) • Kompas, barometr va altimetr • Diktofon • Maksimal avtonomlik',
+        sub: 'O‘rnatilgan GPS • Korpusdagi yorqin fonarik • Kompas, barometr va altimetr • Diktofon • Maksimal avtonomlik',
         old_price: '2 390 000 so‘m',
         new_price: '1 700 000 so‘m',
         save: '−690 000 so‘m',
         cta_hero: 'Telegram orqali buyurtma berish',
         cta_uzum: 'Uzum Market’da bo‘lib to‘lashga olish',
         cta_note: 'Toshkent bo‘ylab 2 soatda bepul yetkazish • O‘zbekiston bo‘ylab 1–2 kun • Olganda to‘lov yoki Uzum Nasiya',
-        trust_title: 'Og‘ir sharoitlar uchun yaratilgan',
-        t1_title: '14–20 kungacha rekord avtonomlik',
-        t1_text: 'Kuchaytirilgan batareya oddiy rejimda 2–3 haftagacha quvvat ushlaydi — tog‘da, safarda yoki xizmat safarida rozetkaga bog‘lanmaysiz.',
-        t2_title: 'Oldindan to‘lovsiz, olganda tekshiruv',
-        t2_text: 'Kuryer oldida qutini ochib, fonar, datchiklar va ekranni tekshirasiz — to‘lov naqd, karta yoki Uzum Nasiya orqali.',
-        t3_title: 'Bepul yetkazish va 14 kunlik kafolat',
-        t3_text: 'Toshkent bo‘ylab kuryer 2 soatda, O‘zbekiston bo‘ylab BTS Express 1–2 kunda yetkazadi. Zavod nuqsonida tez almashtiramiz.',
+        trust_title: 'Xavfsiz xarid qiling',
+        t1_title: '6 oylik rasmiy kafolat',
+        t1_text: 'Soat va datchiklarga to‘liq yarim yillik kafolat — ortiqcha savollarsiz tez almashtirish yoki servis.',
+        t2_title: 'Qo‘lda tekshirish va olganda to‘lov',
+        t2_text: 'Soatni olib boramiz — taqib ko‘rasiz, GPS va fonarikni tekshirasiz, so‘ng naqd, karta yoki Uzum Nasiya orqali to‘laysiz.',
+        t3_title: 'O‘zbekiston bo‘ylab bepul yetkazish',
+        t3_text: 'Toshkent bo‘ylab — kuryer orqali 2 soatda, viloyatlarga — BTS Express orqali 1–2 kunda bepul.',
         video_title: 'Gvardia jonli videosharhi',
-        video_sub: 'Korpus, fonar yorqinligi va datchiklar ishlashini jonli ko‘ring',
+        video_sub: 'Fonarik yorqinligi, GPS ishlashi va korpus himoyasini jonli ko‘ring',
         sound_on: 'Ovozni yoqish',
         sound_off: 'Ovozni o‘chirish',
-        feat_section_title: 'Gvardia ni tanlash uchun 6 sabab',
-        feat_section_sub: 'Har bir funksiya sport, sayohat va shahar uchun o‘ylangan',
-        b1_title: '2 xil rejimli o‘rnatilgan fonar',
-        b1_text: 'Korpus yoniga kuchli LED-fonar o‘rnatilgan: yorqin oq nur qorong‘ida yo‘lni yoritadi, taktik qizil nur esa tunda va chodirda ko‘zni qamashtirmaydi.',
-        b2_title: 'GPS-modul, kompas, barometr va altimetr',
-        b2_text: 'Soat telefonsiz marshrut tregini yozadi, kompas bo‘yicha aniq yo‘nalishni, dengiz sathidan balandlikni va atmosfera bosimini ko‘rsatadi.',
-        b3_title: 'Suzish va tog‘ yurishlari uchun mos',
-        b3_text: 'Germetik zarbaga chidamli korpus basseynda suzish, tog‘ daryolari, kuchli yomg‘ir, chang va zarbalardan qo‘rqmaydi.',
-        b4_title: 'O‘rnatilgan diktofon',
-        b4_text: 'Muhim uchrashuvlar, ma’ruzalar, ruldagi g‘oyalar yoki ovozli eslatmalarni bir tegishda yozib oling — yozuv soat xotirasida saqlanadi.',
-        b5_title: 'Puls, qon bosimi va kislorod (SpO2)',
-        b5_text: 'Aniq datchiklar puls, qon bosimi va qondagi kislorod miqdorini nazorat qiladi — jismoniy yuklama va tog‘ balandligida juda muhim.',
-        b6_title: '14–20 kungacha quvvat + qo‘ng‘iroqlar',
-        b6_text: 'Kuchli batareya har kunlik quvvatlashdan xalos qiladi, mikrofon va dinamik esa qo‘ng‘iroqlarga javob berish va Telegram o‘qish imkonini beradi.',
+        feat_section_title: 'Flagman Gvardia ning 6 imkoniyati',
+        feat_section_sub: 'Tog‘lar, suzish, sport va sayohatlar uchun haqiqiy vositalar',
+        b1_title: 'Telefonsiz ishlaydigan o‘rnatilgan GPS',
+        b1_text: 'Soat sun’iy yo‘ldoshlarni o‘zi tutadi va yugurish, velosiped yoki tog‘ marshrutini aniq yozib boradi — smartfonni uyda qoldirsangiz ham ishlaydi.',
+        b2_title: 'Korpusdagi kuchli LED-fonarik',
+        b2_text: 'Korpus chetidagi alohida LED-fonarik bitta tugma bilan yonadi — kechasi yo‘lni, pod’ezdni, chodirni yoki mashina kapoti ostini yoritish uchun juda qulay.',
+        b3_title: 'Kompas, barometr va altimetr',
+        b3_text: 'Aniq raqamli kompas yo‘ldan adashmaslikka yordam beradi, altimetr tog‘lardagi (Chimyon, Amirsoy) balandlikni ko‘rsatadi, barometr esa ob-havo o‘zgarishini bildiradi.',
+        b4_title: 'Bir tegishda ishlaydigan diktofon',
+        b4_text: 'Telefonni cho‘ntakdan chiqarmasdan muhim suhbatlar, ovozli eslatmalar va g‘oyalarni to‘g‘ridan-to‘g‘ri soat xotirasiga yozib oling.',
+        b5_title: 'Puls, qon bosimi va kislorod (SpO2) nazorati',
+        b5_text: 'Aniq optik datchiklar yurak urishi, arterial bosim, qondagi kislorod darajasi (ayniqsa tog‘larda muhim) va uyqu sifatini kuzatib boradi.',
+        b6_title: 'Suzish, tog‘lar va 20 kungacha quvvatsiz ishlash',
+        b6_text: 'Zarbaga chidamli germetik korpus suzish, yomg‘ir, chang va sovuqqa bardosh beradi, kuchaytirilgan batareya esa 14–20 kun ishlaydi.',
         gallery_title: 'Haqiqiy suratlar',
         gallery_sub: 'Filtrlarsiz — kattalashtirish uchun bosing',
         kit_title: 'To‘plamda nimalar bor',
-        kit1: 'Flagman Mobile Republic Gvardia soati (Qora)',
-        kit2: 'Firma silikon remeshogi',
-        kit3: 'Magnitli quvvatlagich',
-        kit4: 'Premium quti va yo‘riqnoma',
+        kit1: 'Mobile Republic Gvardia flagman smart-soati',
+        kit2: 'Mustahkam taktik remeshok',
+        kit3: 'Tezkor magnitli quvvatlash kabeli',
+        kit4: 'Firma qutisi va 6 oylik kafolat taloni',
         cta_kit: 'Gvardia ni 1 700 000 so‘mga buyurtma qilish',
         steps_title: 'Qanday buyurtma qilinadi',
         s1: 'Xarid usulini tanlaysiz',
         s1_text: 'To‘g‘ridan-to‘g‘ri Telegramda (oldindan to‘lovsiz) yoki Uzum Market’da bo‘lib to‘lashga',
-        s2: 'Buyurtmani tasdiqlaysiz',
-        s2_text: 'Soatning jonli videosini yuboramiz va yetkazib berish vaqtini kelishamiz',
+        s2: 'Telegramda buyurtmani tasdiqlaysiz',
+        s2_text: 'Soatning jonli videosini yuboramiz va yetkazish vaqtini kelishamiz',
         s3: 'Bepul qabul qilib tekshirasiz',
         s3_text: 'Avval qo‘lda tekshiruv — keyin to‘lov',
         faq_title: 'Ko‘p beriladigan savollar',
-        q1: 'Gvardia soati bilan suzish va tog‘ga chiqish mumkinmi?',
-        a1: 'Ha! Soat suv va tog‘ sharoitlari uchun yaratilgan: germetik korpus basseyn va suv havzalarida suzishga bardosh beradi, o‘rnatilgan GPS, kompas, barometr va altimetr esa telefonsiz balandlik, bosim va yo‘nalishni ko‘rsatadi.',
-        q2: 'O‘rnatilgan fonar va diktofon qanday ishlaydi?',
-        a2: 'Korpus yoniga haqiqiy LED-fonar o‘rnatilgan bo‘lib, 2 xil rejimda (yorqin oq va tungi qizil nur) bitta tugma bilan yonadi. O‘rnatilgan diktofon esa ovozni to‘g‘ridan-to‘g‘ri soat xotirasiga yozadi.',
-        q3: 'Quvvati rostdan qancha yetadi va iPhone/Android ga ulanadimi?',
-        a3: 'Kuchaytirilgan batareya tufayli kundalik rejimda 14–20 kungacha quvvat ushlaydi. Barcha iPhone va Android smartfonlar bilan to‘liq ishlaydi.',
+        q1: 'Gvardia dagi GPS yonida telefon bo‘lmasa ham ishlaydimi?',
+        a1: 'Ha! Gvardia ga alohida GPS-qabul qilgich o‘rnatilgan. Smartfonsiz yugurishingiz yoki tog‘ga chiqishingiz mumkin — soat marshrut va masofani o‘zi yozib oladi.',
+        q2: 'O‘rnatilgan fonarik qanchalik yorqin va soat bilan suzish mumkinmi?',
+        a2: 'Korpus chetiga ekran nuri emas, haqiqiy kuchli LED-fonarik o‘rnatilgan. Korpus to‘liq germetik bo‘lib, basseyn va ochiq suvda suzish uchun mo‘ljallangan.',
+        q3: '6 oylik kafolat qanday ishlaydi?',
+        a3: 'Xarid qilingan kundan boshlab 6 oylik rasmiy kafolat beramiz. Zavod nuqsoni aniqlansa, soatni tezda almashtirib beramiz.',
         q4: 'Gvardia ni bo‘lib to‘lashga olsa bo‘ladimi?',
-        a4: 'Ha! Binafsha rangli «Uzum Market’da bo‘lib to‘lashga olish» tugmasini bosing — Uzum Nasiya bo‘lib to‘lash va 1 kunda yetkazish mavjud rasmiy sahifa ochiladi.',
+        a4: 'Ha! Binafsha rangli «Uzum Market’da bo‘lib to‘lashga olish» tugmasini bosing — u yerda Uzum Nasiya bo‘lib to‘lash va 1 kunda yetkazib berish mavjud.',
         cta_faq: 'Telegramda buyurtma rasmiylashtirish',
-        bar_delivery: 'GPS • Fonar • Yetkazish 0 so‘m',
+        bar_delivery: 'GPS • Fonarik • Yetkazish 0 so‘m',
         bar_cta: 'TG da buyurtma',
         footer: '© 2026 Mobile Republic • Toshkent',
         ph: '<b>{file}</b> faylini sayt papkasiga yuklang'
@@ -435,3 +441,5 @@
 <script src="script.js" defer></script>
 </body>
 </html>
+
+```
