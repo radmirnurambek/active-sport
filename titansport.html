@@ -5,15 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0A0A0A">
   <title>Смарт-часы Mobile Republic TitanSport — 980 000 сум</title>
-  <meta name="description" content="Смарт-часы Mobile Republic TitanSport за 980 000 сум. Стальной корпус, 2 цвета, 2 ремешка (металл + силикон). Бесплатная доставка по Узбекистану.">
+  <meta name="description" content="Смарт-часы Mobile Republic TitanSport: титановый корпус, AMOLED-экран, влагозащита 3 ATM для бассейна, 100+ спорт-режимов, пульс, давление, SpO2 и 10 дней работы. Гарантия 6 месяцев.">
   <meta property="og:title" content="Mobile Republic TitanSport — 980 000 сум">
-  <meta property="og:description" content="2 ремешка в комплекте • Бесплатная доставка • Оплата при получении">
+  <meta property="og:description" content="Титановый корпус • AMOLED • Влагозащита 3 ATM • 2 ремешка • Гарантия 6 месяцев">
   <meta property="og:image" content="titan-gray.jpg">
   <link rel="icon" href="logo.png">
   <link rel="preload" as="image" href="titan-gray.jpg">
   <link rel="stylesheet" href="style.css">
-
-  <!-- Вставь сюда свой рабочий Meta Pixel ID вместо PIXEL_ID при необходимости -->
 </head>
 <body>
 <div class="page">
@@ -33,29 +31,29 @@
     </div>
   </header>
 
-  <!-- Навигация по всем 3 моделям -->
+  <!-- Навигация по моделям (без ценников) -->
   <nav style="display:flex;gap:8px;justify-content:center;padding:10px 16px 0;flex-wrap:wrap;font-size:12px;">
-    <a href="/" style="padding:6px 12px;border-radius:99px;background:#161616;color:#a1a1aa;text-decoration:none;border:1px solid #27272a;">Active Sport • 650k</a>
-    <a href="/titansport" style="padding:6px 12px;border-radius:99px;background:#22c55e;color:#052e16;font-weight:700;text-decoration:none;">TitanSport • 980k</a>
-    <a href="/gvardia" style="padding:6px 12px;border-radius:99px;background:#161616;color:#a1a1aa;text-decoration:none;border:1px solid #27272a;">Gvardia AI • 1.7M</a>
+    <a href="/" style="padding:6px 14px;border-radius:99px;background:#161616;color:#a1a1aa;text-decoration:none;border:1px solid #27272a;">Active Sport</a>
+    <a href="/titansport" style="padding:6px 14px;border-radius:99px;background:#22c55e;color:#052e16;font-weight:700;text-decoration:none;">TitanSport</a>
+    <a href="/gvardia" style="padding:6px 14px;border-radius:99px;background:#161616;color:#a1a1aa;text-decoration:none;border:1px solid #27272a;">Gvardia</a>
   </nav>
 
   <main id="top">
 
     <!-- ===== HERO ===== -->
     <section class="hero" id="hero">
-      <div class="badge"><span class="badge-dot"></span><span data-i18n="badge">СТАЛЬНОЙ КОРПУС • 2 ЦВЕТА • 2 РЕМЕШКА</span></div>
+      <div class="badge"><span class="badge-dot"></span><span data-i18n="badge">ТИТАНОВЫЙ КОРПУС • AMOLED • 3 ATM • ГАРАНТИЯ 6 МЕС.</span></div>
       <h1 class="hero-title" data-i18n="h1">Смарт-часы Mobile Republic TitanSport</h1>
-      <p class="hero-sub" data-i18n="sub">Металлический корпус • Звонки с руки • Уведомления Telegram и Instagram • До 14 дней без зарядки • В комплекте 2 ремешка: металл + силикон</p>
+      <p class="hero-sub" data-i18n="sub">Титановый корпус • Сочный AMOLED-экран • Влагозащита 3 ATM для бассейна • 100+ спорт-режимов • До 10 дней на одном заряде + 2 ремешка</p>
 
-      <!-- Выбор цвета корпуса -->
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0;">
-        <button type="button" id="btnColorGray" style="padding:12px;border-radius:14px;border:2px solid #22c55e;background:#141414;color:#fff;font-weight:700;font-size:13px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;">
-          <span style="width:14px;height:14px;border-radius:50%;background:#9ca3af;border:1px solid #fff;"></span>
+      <!-- Переключатель цвета -->
+      <div style="display:flex;gap:8px;justify-content:center;margin:14px 0 10px;">
+        <button type="button" id="btnColorGray" class="color-pill is-active" data-color="gray" style="display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;border:2px solid #22c55e;background:#18181b;color:#fff;font-size:13px;font-weight:600;cursor:pointer;">
+          <span style="width:14px;height:14px;border-radius:50%;background:#9ca3af;display:inline-block;border:1px solid #fff;"></span>
           <span data-i18n="color_gray">Титановый Серый</span>
         </button>
-        <button type="button" id="btnColorBlack" style="padding:12px;border-radius:14px;border:2px solid #27272a;background:#141414;color:#a1a1aa;font-weight:700;font-size:13px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;">
-          <span style="width:14px;height:14px;border-radius:50%;background:#09090b;border:1px solid #71717a;"></span>
+        <button type="button" id="btnColorBlack" class="color-pill" data-color="black" style="display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;border:2px solid #27272a;background:#18181b;color:#a1a1aa;font-size:13px;font-weight:600;cursor:pointer;">
+          <span style="width:14px;height:14px;border-radius:50%;background:#111827;display:inline-block;border:1px solid #52525b;"></span>
           <span data-i18n="color_black">Тактический Чёрный</span>
         </button>
       </div>
@@ -67,9 +65,9 @@
       <div class="price-card">
         <div class="price-row">
           <span class="price-new" data-i18n="new_price">980 000 сум</span>
-          <span class="price-save" data-i18n="save">−510 000 сум</span>
+          <span class="price-save" data-i18n="save">−370 000 сум</span>
         </div>
-        <span class="price-old" data-i18n="old_price">1 490 000 сум</span>
+        <span class="price-old" data-i18n="old_price">1 350 000 сум</span>
       </div>
 
       <a class="btn btn-lg btn-pulse" data-order="hero" href="#" target="_blank" rel="noopener">
@@ -77,12 +75,12 @@
         <span data-i18n="cta_hero">Заказать в Telegram</span>
       </a>
 
-      <!-- Дополнительная кнопка Uzum Market -->
+      <!-- Кнопка Uzum Market (замените href на свою ссылку TitanSport) -->
       <a class="btn btn-lg" data-uzum="hero" href="https://uzum.uz" target="_blank" rel="noopener" style="margin-top:10px;background:#7000ff;color:#fff;box-shadow:none;">
         <span data-i18n="cta_uzum">Купить в рассрочку на Uzum Market</span>
       </a>
 
-      <p class="cta-note" data-i18n="cta_note">По Ташкенту привезём оба цвета на выбор • Оплата при получении • Бесплатная доставка по Узбекистану</p>
+      <p class="cta-note" data-i18n="cta_note">Бесплатная доставка по Ташкенту за 2 часа • По Узбекистану 1–2 дня • Оплата при получении или рассрочка Uzum</p>
     </section>
 
     <!-- ===== TRUST ===== -->
@@ -90,24 +88,24 @@
       <h2 class="section-title" data-i18n="trust_title">Покупаете без риска</h2>
       <div class="cards">
         <div class="card trust">
-          <div class="trust-ico"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg></div>
+          <div class="trust-ico"><svg viewBox="0 0 24 24"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
           <div>
-            <h3 data-i18n="t1_title">Примерка 2 цветов по Ташкенту</h3>
-            <p data-i18n="t1_text">Привезём и Серый, и Чёрный за 2 часа — выберете вживую. В регионы доставка BTS Express за 1–2 дня бесплатно.</p>
+            <h3 data-i18n="t1_title">Официальная гарантия 6 месяцев</h3>
+            <p data-i18n="t1_text">Полные полгода гарантии на часы и датчики — быстрый обмен или сервис без лишних вопросов.</p>
           </div>
         </div>
         <div class="card trust">
           <div class="trust-ico"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="2"/><path d="M2.5 10h19M6.5 14.5h4"/></svg></div>
           <div>
-            <h3 data-i18n="t2_title">Оплата при получении</h3>
-            <p data-i18n="t2_text">Сначала открываете и проверяете часы при курьере, затем оплачиваете наличными или картой (Click / Payme).</p>
+            <h3 data-i18n="t2_title">Примерка и оплата при получении</h3>
+            <p data-i18n="t2_text">Можем привезти оба цвета на выбор по Ташкенту — примерите на руке и оплатите тот, который понравится, наличными, картой или в рассрочку Uzum Nasiya.</p>
           </div>
         </div>
         <div class="card trust">
-          <div class="trust-ico"><svg viewBox="0 0 24 24"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+          <div class="trust-ico"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg></div>
           <div>
-            <h3 data-i18n="t3_title">Гарантия 14 дней</h3>
-            <p data-i18n="t3_text">Быстрый обмен на новые часы при обнаружении заводского брака.</p>
+            <h3 data-i18n="t3_title">Бесплатная доставка по Узбекистану</h3>
+            <p data-i18n="t3_text">По Ташкенту — курьером за 2 часа, в регионы — через BTS Express за 1–2 дня бесплатно.</p>
           </div>
         </div>
       </div>
@@ -116,7 +114,7 @@
     <!-- ===== VIDEO ===== -->
     <section class="section">
       <h2 class="section-title" data-i18n="video_title">Живой видеообзор TitanSport</h2>
-      <p class="section-sub" data-i18n="video_sub">Посмотрите стальной корпус и оба ремешка вживую</p>
+      <p class="section-sub" data-i18n="video_sub">Посмотрите титановый корпус, яркость AMOLED-экрана и оба ремешка</p>
 
       <div class="video-box media-box">
         <video id="promoVideo" src="titan-video.mp4" poster="titan-gray.jpg" autoplay muted loop playsinline preload="metadata" data-media="titan-video.mp4"></video>
@@ -126,12 +124,87 @@
           <span data-i18n="sound_on">Включить звук</span>
         </button>
       </div>
+    </section>
 
-      <div class="benefits">
-        <div class="card benefit"><span class="num">01</span><h3 data-i18n="b1_title">Брутальный стальной корпус</h3><p data-i18n="b1_text">Усиленный металлический безель защищает экран от ударов и царапин.</p></div>
-        <div class="card benefit"><span class="num">02</span><h3 data-i18n="b2_title">Звонки и мессенджеры</h3><p data-i18n="b2_text">Отвечайте на звонки за рулём и читайте Telegram и Instagram с экрана.</p></div>
-        <div class="card benefit"><span class="num">03</span><h3 data-i18n="b3_title">До 14 дней без подзарядки</h3><p data-i18n="b3_text">Мощный аккумулятор — забываете о розетке на 1.5–2 недели.</p></div>
-        <div class="card benefit"><span class="num">04</span><h3 data-i18n="b4_title">Влагозащита IP68</h3><p data-i18n="b4_text">Не боятся воды, дождя, душа и интенсивных тренировок.</p></div>
+    <!-- ===== VISUAL FEATURES (6 ОТДЕЛЬНЫХ БЛОКОВ С ФОТО) ===== -->
+    <section class="section">
+      <h2 class="section-title" data-i18n="feat_section_title">6 причин выбрать TitanSport</h2>
+      <p class="section-sub" data-i18n="feat_section_sub">Премиальные материалы, бассейн, спорт и здоровье в одном корпусе</p>
+
+      <div style="display:flex;flex-direction:column;gap:16px;">
+
+        <!-- Фишка 1: Титановый корпус + 2 ремешка -->
+        <article class="card" style="padding:0;overflow:hidden;">
+          <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
+            <img src="titan-feat1.jpg" alt="Титановый корпус TitanSport" loading="lazy" data-media="titan-feat1.jpg" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div style="padding:16px;">
+            <span class="num" style="display:inline-block;margin-bottom:6px;">01 • ТИТАНОВЫЙ КОРПУС</span>
+            <h3 data-i18n="b1_title" style="margin:0 0 6px;font-size:18px;">Лёгкий и прочный титановый корпус</h3>
+            <p data-i18n="b1_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Корпус из титанового сплава не боится ударов, царапин и коррозии, при этом почти не ощущается на руке. В комплекте сразу 2 ремешка: металлический браслет под костюм и силиконовый для спорта.</p>
+          </div>
+        </article>
+
+        <!-- Фишка 2: AMOLED-экран -->
+        <article class="card" style="padding:0;overflow:hidden;">
+          <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
+            <img src="titan-feat2.jpg" alt="AMOLED-экран TitanSport" loading="lazy" data-media="titan-feat2.jpg" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div style="padding:16px;">
+            <span class="num" style="display:inline-block;margin-bottom:6px;">02 • СОЧНЫЙ AMOLED</span>
+            <h3 data-i18n="b2_title" style="margin:0 0 6px;font-size:18px;">Яркий AMOLED-дисплей с Always-On</h3>
+            <p data-i18n="b2_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Глубокий чёрный цвет, плавная анимация меню без рывков и высокая яркость — время и уведомления чётко читаются даже под прямым солнцем Ташкента.</p>
+          </div>
+        </article>
+
+        <!-- Фишка 3: Влагозащита 3 ATM для бассейнов -->
+        <article class="card" style="padding:0;overflow:hidden;">
+          <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
+            <img src="titan-feat3.jpg" alt="Влагозащита 3 ATM для бассейна" loading="lazy" data-media="titan-feat3.jpg" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div style="padding:16px;">
+            <span class="num" style="display:inline-block;margin-bottom:6px;">03 • ЗАЩИТА 3 ATM</span>
+            <h3 data-i18n="b3_title" style="margin:0 0 6px;font-size:18px;">Влагозащита 3 ATM — подходят для бассейна</h3>
+            <p data-i18n="b3_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Часы не нужно снимать перед душем, плаванием в бассейне или пробежкой под ливнем — герметичный корпус надёжно защищён от воды и пота.</p>
+          </div>
+        </article>
+
+        <!-- Фишка 4: 100+ спортивных режимов -->
+        <article class="card" style="padding:0;overflow:hidden;">
+          <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
+            <img src="titan-feat4.jpg" alt="Более 100 спортивных режимов" loading="lazy" data-media="titan-feat4.jpg" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div style="padding:16px;">
+            <span class="num" style="display:inline-block;margin-bottom:6px;">04 • 100+ ТРЕНИРОВОК</span>
+            <h3 data-i18n="b4_title" style="margin:0 0 6px;font-size:18px;">Более 100 спортивных режимов</h3>
+            <p data-i18n="b4_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Плавание, бег, тренажёрный зал, велосипед, футбол, единоборства и десятки других активностей с точным подсчётом калорий, шагов и пульсовых зон.</p>
+          </div>
+        </article>
+
+        <!-- Фишка 5: Пульс, давление, SpO2 -->
+        <article class="card" style="padding:0;overflow:hidden;">
+          <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
+            <img src="titan-feat5.jpg" alt="Пульс, давление и кислород SpO2" loading="lazy" data-media="titan-feat5.jpg" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div style="padding:16px;">
+            <span class="num" style="display:inline-block;margin-bottom:6px;">05 • ПУЛЬС, ДАВЛЕНИЕ, SpO2</span>
+            <h3 data-i18n="b5_title" style="margin:0 0 6px;font-size:18px;">Датчики пульса, давления и кислорода (SpO2)</h3>
+            <p data-i18n="b5_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Контролируйте частоту пульса, артериальное давление, сатурацию кислорода в крови (SpO2) и качество сна прямо со своего запястья.</p>
+          </div>
+        </article>
+
+        <!-- Фишка 6: Автономность 10 дней + звонки -->
+        <article class="card" style="padding:0;overflow:hidden;">
+          <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
+            <img src="titan-feat6.jpg" alt="10 дней на одном заряде" loading="lazy" data-media="titan-feat6.jpg" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div style="padding:16px;">
+            <span class="num" style="display:inline-block;margin-bottom:6px;">06 • ДО 10 ДНЕЙ БАТАРЕИ</span>
+            <h3 data-i18n="b6_title" style="margin:0 0 6px;font-size:18px;">До 10 дней на одном заряде + звонки с руки</h3>
+            <p data-i18n="b6_text" style="margin:0;color:#a1a1aa;font-size:14px;line-height:1.5;">Забудьте о ежедневной зарядке: аккумулятор держит до 10 дней активного использования, а встроенный динамик и микрофон позволяют отвечать на звонки и читать сообщения.</p>
+          </div>
+        </article>
+
       </div>
     </section>
 
@@ -152,10 +225,10 @@
       <div class="card kit">
         <h3 class="kit-title" data-i18n="kit_title">Что в комплекте</h3>
         <ul class="kit-list">
-          <li><span class="check"></span><span data-i18n="kit1">Часы TitanSport (Серый или Чёрный на выбор)</span></li>
-          <li><span class="check"></span><span data-i18n="kit2">Металлический браслет в цвет корпуса</span></li>
-          <li><span class="check"></span><span data-i18n="kit3">Силиконовый ремешок для спорта</span></li>
-          <li><span class="check"></span><span data-i18n="kit4">Магнитная зарядка и фирменная коробка</span></li>
+          <li><span class="check"></span><span data-i18n="kit1">Часы TitanSport в титановом корпусе</span></li>
+          <li><span class="check"></span><span data-i18n="kit2">Металлический браслет + силиконовый ремешок (2 шт.)</span></li>
+          <li><span class="check"></span><span data-i18n="kit3">Магнитная зарядка</span></li>
+          <li><span class="check"></span><span data-i18n="kit4">Фирменная коробка и гарантийный талон на 6 мес.</span></li>
         </ul>
       </div>
 
@@ -169,9 +242,9 @@
     <section class="section">
       <h2 class="section-title" data-i18n="steps_title">Как заказать</h2>
       <ol class="steps">
-        <li class="step"><span class="step-num">1</span><div><h3 data-i18n="s1">Выбираете цвет и нажимаете кнопку</h3><p data-i18n="s1_text">Откроется личный чат в Telegram с готовым сообщением</p></div></li>
-        <li class="step"><span class="step-num">2</span><div><h3 data-i18n="s2">Отправляете сообщение</h3><p data-i18n="s2_text">Пришлём живое видео часов и уточним адрес доставки</p></div></li>
-        <li class="step"><span class="step-num">3</span><div><h3 data-i18n="s3">Получаете бесплатно и оплачиваете при проверке</h3><p data-i18n="s3_text">Сначала проверка — потом оплата</p></div></li>
+        <li class="step"><span class="step-num">1</span><div><h3 data-i18n="s1">Выбираете цвет и способ покупки</h3><p data-i18n="s1_text">Напрямую в Telegram (без предоплаты) или в рассрочку на Uzum Market</p></div></li>
+        <li class="step"><span class="step-num">2</span><div><h3 data-i18n="s2">Подтверждаете заказ в Telegram</h3><p data-i18n="s2_text">Пришлём живое видео часов и согласуем время доставки</p></div></li>
+        <li class="step"><span class="step-num">3</span><div><h3 data-i18n="s3">Примеряете и оплачиваете при получении</h3><p data-i18n="s3_text">Сначала проверка на руке — потом оплата</p></div></li>
       </ol>
     </section>
 
@@ -180,19 +253,19 @@
       <h2 class="section-title" data-i18n="faq_title">Частые вопросы</h2>
       <div class="faq">
         <div class="faq-item">
-          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q1">Оба ремешка (металл и силикон) точно идут в комплекте?</span><i class="plus"></i></button>
+          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q1">Можно ли в часах TitanSport плавать в бассейне?</span><i class="plus"></i></button>
           <div class="faq-a"><p data-i18n="a1"></p></div>
         </div>
         <div class="faq-item">
-          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q2">Можно ли в Ташкенте посмотреть оба цвета перед покупкой?</span><i class="plus"></i></button>
+          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q2">Как действует гарантия 6 месяцев?</span><i class="plus"></i></button>
           <div class="faq-a"><p data-i18n="a2"></p></div>
         </div>
         <div class="faq-item">
-          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q3">Подойдут ли часы к iPhone и Android?</span><i class="plus"></i></button>
+          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q3">Можно ли посмотреть оба цвета при доставке?</span><i class="plus"></i></button>
           <div class="faq-a"><p data-i18n="a3"></p></div>
         </div>
         <div class="faq-item">
-          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q4">Можно ли оформить в рассрочку?</span><i class="plus"></i></button>
+          <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="q4">Можно ли оформить TitanSport в рассрочку?</span><i class="plus"></i></button>
           <div class="faq-a"><p data-i18n="a4"></p></div>
         </div>
       </div>
@@ -210,7 +283,7 @@
   <div class="bottom-bar" id="bottomBar" aria-hidden="true">
     <div class="bar-price">
       <strong data-i18n="new_price">980 000 сум</strong>
-      <small data-i18n="bar_delivery">2 ремешка • Доставка 0 сум</small>
+      <small data-i18n="bar_delivery">Титан • AMOLED • Доставка 0 сум</small>
     </div>
     <a class="btn btn-bar" data-order="bar" href="#" target="_blank" rel="noopener" tabindex="-1" data-i18n="bar_cta">Заказать в TG</a>
   </div>
@@ -230,144 +303,127 @@
   window.PAGE_CONFIG = {
     model: 'titansport',
     price: 980000,
-    uzumUrl: 'https://uzum.uz', // Замени на прямую ссылку TitanSport на Uzum Market
+    uzumUrl: 'https://uzum.uz',
     hasColorPicker: true,
     colors: {
-      gray: { img: 'titan-gray.jpg', ru: 'Серый', uz: 'Kulrang' },
-      black: { img: 'titan-black.jpg', ru: 'Чёрный', uz: 'Qora' }
+      gray: { ru: 'Титановый Серый', uz: 'Titan Kulrang', img: 'titan-gray.jpg' },
+      black: { ru: 'Тактический Чёрный', uz: 'Taktik Qora', img: 'titan-black.jpg' }
     },
     i18n: {
       ru: {
         meta_title: 'Смарт-часы Mobile Republic TitanSport — 980 000 сум',
-        tg_msg_tpl: 'Здравствуйте! Хочу заказать часы TitanSport {color} (980 000 сум)',
+        tg_msg_tpl: 'Здравствуйте! Хочу заказать часы TitanSport (цвет: {color}, 980 000 сум)',
         order_short: 'Заказать',
-        badge: 'СТАЛЬНОЙ КОРПУС • 2 ЦВЕТА • 2 РЕМЕШКА',
+        badge: 'ТИТАНОВЫЙ КОРПУС • AMOLED • 3 ATM • ГАРАНТИЯ 6 МЕС.',
         h1: 'Смарт-часы Mobile Republic TitanSport',
-        sub: 'Металлический корпус • Звонки с руки • Уведомления Telegram и Instagram • До 14 дней без зарядки • В комплекте 2 ремешка: металл + силикон',
+        sub: 'Титановый корпус • Сочный AMOLED-экран • Влагозащита 3 ATM для бассейна • 100+ спорт-режимов • До 10 дней на одном заряде + 2 ремешка',
         color_gray: 'Титановый Серый',
         color_black: 'Тактический Чёрный',
-        old_price: '1 490 000 сум',
+        old_price: '1 350 000 сум',
         new_price: '980 000 сум',
-        save: '−510 000 сум',
+        save: '−370 000 сум',
         cta_hero: 'Заказать в Telegram',
         cta_uzum: 'Купить в рассрочку на Uzum Market',
-        cta_note: 'По Ташкенту привезём оба цвета на выбор • Оплата при получении • Бесплатная доставка по Узбекистану',
+        cta_note: 'Бесплатная доставка по Ташкенту за 2 часа • По Узбекистану 1–2 дня • Оплата при получении или рассрочка Uzum',
         trust_title: 'Покупаете без риска',
-        t1_title: 'Примерка 2 цветов по Ташкенту',
-        t1_text: 'Привезём и Серый, и Чёрный за 2 часа — выберете вживую. В регионы доставка BTS Express за 1–2 дня бесплатно.',
-        t2_title: 'Оплата при получении',
-        t2_text: 'Сначала открываете и проверяете часы при курьере, затем оплачиваете наличными или картой (Click / Payme).',
-        t3_title: 'Гарантия 14 дней',
-        t3_text: 'Быстрый обмен на новые часы при обнаружении заводского брака.',
+        t1_title: 'Официальная гарантия 6 месяцев',
+        t1_text: 'Полные полгода гарантии на часы и датчики — быстрый обмен или сервис без лишних вопросов.',
+        t2_title: 'Примерка и оплата при получении',
+        t2_text: 'Можем привезти оба цвета на выбор по Ташкенту — примерите на руке и оплатите тот, который понравится, наличными, картой или в рассрочку Uzum Nasiya.',
+        t3_title: 'Бесплатная доставка по Узбекистану',
+        t3_text: 'По Ташкенту — курьером за 2 часа, в регионы — через BTS Express за 1–2 дня бесплатно.',
         video_title: 'Живой видеообзор TitanSport',
-        video_sub: 'Посмотрите стальной корпус и оба ремешка вживую',
+        video_sub: 'Посмотрите титановый корпус, яркость AMOLED-экрана и оба ремешка',
         sound_on: 'Включить звук',
         sound_off: 'Выключить звук',
-        b1_title: 'Брутальный стальной корпус',
-        b1_text: 'Усиленный металлический безель защищает экран от ударов и царапин.',
-        b2_title: 'Звонки и мессенджеры',
-        b2_text: 'Отвечайте на звонки за рулём и читайте Telegram и Instagram с экрана.',
-        b3_title: 'До 14 дней без подзарядки',
-        b3_text: 'Мощный аккумулятор — забываете о розетке на 1.5–2 недели.',
-        b4_title: 'Влагозащита IP68',
-        b4_text: 'Не боятся воды, дождя, душа и интенсивных тренировок.',
+        feat_section_title: '6 причин выбрать TitanSport',
+        feat_section_sub: 'Премиальные материалы, бассейн, спорт и здоровье в одном корпусе',
+        b1_title: 'Лёгкий и прочный титановый корпус',
+        b1_text: 'Корпус из титанового сплава не боится ударов, царапин и коррозии, при этом почти не ощущается на руке. В комплекте сразу 2 ремешка: металлический браслет под костюм и силиконовый для спорта.',
+        b2_title: 'Яркий AMOLED-дисплей с Always-On',
+        b2_text: 'Глубокий чёрный цвет, плавная анимация меню без рывков и высокая яркость — время и уведомления чётко читаются даже под прямым солнцем Ташкента.',
+        b3_title: 'Влагозащита 3 ATM — подходят для бассейна',
+        b3_text: 'Часы не нужно снимать перед душем, плаванием в бассейне или пробежкой под ливнем — герметичный корпус надёжно защищён от воды и пота.',
+        b4_title: 'Более 100 спортивных режимов',
+        b4_text: 'Плавание, бег, тренажёрный зал, велосипед, футбол, единоборства и десятки других активностей с точным подсчётом калорий, шагов и пульсовых зон.',
+        b5_title: 'Датчики пульса, давления и кислорода (SpO2)',
+        b5_text: 'Контролируйте частоту пульса, артериальное давление, сатурацию кислорода в крови (SpO2) и качество сна прямо со своего запястья.',
+        b6_title: 'До 10 дней на одном заряде + звонки с руки',
+        b6_text: 'Забудьте о ежедневной зарядке: аккумулятор держит до 10 дней активного использования, а встроенный динамик и микрофон позволяют отвечать на звонки и читать сообщения.',
         gallery_title: 'Реальные фото',
         gallery_sub: 'Без фильтров — нажмите, чтобы увеличить',
         kit_title: 'Что в комплекте',
-        kit1: 'Часы TitanSport (Серый или Чёрный на выбор)',
-        kit2: 'Металлический браслет в цвет корпуса',
-        kit3: 'Силиконовый ремешок для спорта',
-        kit4: 'Магнитная зарядка и фирменная коробка',
+        kit1: 'Часы TitanSport в титановом корпусе',
+        kit2: 'Металлический браслет + силиконовый ремешок (2 шт.)',
+        kit3: 'Магнитная зарядка',
+        kit4: 'Фирменная коробка и гарантийный талон на 6 мес.',
         cta_kit: 'Заказать TitanSport за 980 000 сум',
         steps_title: 'Как заказать',
-        s1: 'Выбираете цвет и нажимаете кнопку',
-        s1_text: 'Откроется личный чат в Telegram с готовым сообщением',
-        s2: 'Отправляете сообщение',
-        s2_text: 'Пришлём живое видео часов и уточним адрес доставки',
-        s3: 'Получаете бесплатно и оплачиваете при проверке',
-        s3_text: 'Сначала проверка — потом оплата',
+        s1: 'Выбираете цвет и способ покупки',
+        s1_text: 'Напрямую в Telegram (без предоплаты) или в рассрочку на Uzum Market',
+        s2: 'Подтверждаете заказ в Telegram',
+        s2_text: 'Пришлём живое видео часов и согласуем время доставки',
+        s3: 'Примеряете и оплачиваете при получении',
+        s3_text: 'Сначала проверка на руке — потом оплата',
         faq_title: 'Частые вопросы',
-        q1: 'Оба ремешка (металл и силикон) точно идут в комплекте?',
-        a1: 'Да! В коробке сразу лежат 2 ремешка: стальной браслет в цвет корпуса и мягкий силиконовый ремешок для спорта и повседневной носки.',
-        q2: 'Можно ли в Ташкенте посмотреть оба цвета перед покупкой?',
-        a2: 'Да, курьер бесплатно привезёт по Ташкенту оба цвета (Титановый Серый и Тактический Чёрный) — примерите на руку и оплатите выбранный вариант.',
-        q3: 'Подойдут ли часы к iPhone и Android?',
-        a3: 'Да, подключаются по Bluetooth к любому iPhone и Android за пару минут.',
-        q4: 'Можно ли оформить в рассрочку?',
-        a4: 'Да, нажмите фиолетовую кнопку «Купить в рассрочку на Uzum Market» — там доступна рассрочка Uzum Nasiya с доставкой за 1 день.',
+        q1: 'Можно ли в часах TitanSport плавать в бассейне?',
+        a1: 'Да! Влагозащита 3 ATM позволяет спокойно плавать в бассейне, принимать душ и тренироваться под дождём, не снимая часы с руки.',
+        q2: 'Как действует гарантия 6 месяцев?',
+        a2: 'Мы даём официальную гарантию 6 месяцев со дня покупки. Если возникнет заводской дефект — оперативно обменяем часы или устраним неисправность.',
+        q3: 'Можно ли посмотреть оба цвета при доставке?',
+        a3: 'Да, по Ташкенту курьер бесплатно привезёт оба цвета (Титановый Серый и Тактический Чёрный) — примерите и оплатите тот, который больше подойдёт.',
+        q4: 'Можно ли оформить TitanSport в рассрочку?',
+        a4: 'Да! Нажмите фиолетовую кнопку «Купить в рассрочку на Uzum Market» — там доступна рассрочка Uzum Nasiya и доставка за 1 день.',
         cta_faq: 'Оформить заказ в Telegram',
-        bar_delivery: '2 ремешка • Доставка 0 сум',
+        bar_delivery: 'Титан • AMOLED • Доставка 0 сум',
         bar_cta: 'Заказать в TG',
         footer: '© 2026 Mobile Republic • Ташкент',
         ph: 'Загрузите <b>{file}</b> в папку сайта'
       },
       uz: {
         meta_title: 'Mobile Republic TitanSport smart-soati — 980 000 so‘m',
-        tg_msg_tpl: 'Assalomu alaykum! TitanSport {color} soatini buyurtma qilmoqchiman (980 000 so\'m)',
+        tg_msg_tpl: 'Assalomu alaykum! TitanSport soatini buyurtma qilmoqchiman (rangi: {color}, 980 000 so\'m)',
         order_short: 'Buyurtma',
-        badge: 'PO‘LAT KORPUS • 2 XIL RANG • 2 TA REMESHOK',
+        badge: 'TITAN KORPUS • AMOLED • 3 ATM • 6 OY KAFOLAT',
         h1: 'Mobile Republic TitanSport smart-soati',
-        sub: 'Metall korpus • Qo‘ng‘iroqlar • Telegram va Instagram xabarlari • 14 kungacha quvvat • To‘plamda 2 ta remeshok: metall + silikon',
+        sub: 'Titan korpus • Yorqin AMOLED-ekran • Basseyn uchun 3 ATM suvdan himoya • 100+ sport rejimi • Bir quvvatda 10 kungacha + 2 ta kamar',
         color_gray: 'Titan Kulrang',
         color_black: 'Taktik Qora',
-        old_price: '1 490 000 so‘m',
+        old_price: '1 350 000 so‘m',
         new_price: '980 000 so‘m',
-        save: '−510 000 so‘m',
+        save: '−370 000 so‘m',
         cta_hero: 'Telegram orqali buyurtma berish',
         cta_uzum: 'Uzum Market’da bo‘lib to‘lashga olish',
-        cta_note: 'Toshkent bo‘ylab ikkala rangni tanlashga olib boramiz • Qabul qilganda to‘lov • Bepul yetkazib berish',
+        cta_note: 'Toshkent bo‘ylab 2 soatda bepul yetkazish • O‘zbekiston bo‘ylab 1–2 kun • Olganda to‘lov yoki Uzum Nasiya',
         trust_title: 'Xavfsiz xarid qiling',
-        t1_title: 'Toshkent bo‘ylab 2 rangni ko‘rib tanlash',
-        t1_text: '2 soat ichida Kulrang va Qora ranglarni olib boramiz — jonli tanlaysiz. Viloyatlarga BTS Express orqali 1–2 kunda bepul.',
-        t2_title: 'Qabul qilganda to‘lov',
-        t2_text: 'Avval kuryer oldida soatni ochib tekshirasiz, keyin naqd yoki karta (Click / Payme) orqali to‘laysiz.',
-        t3_title: '14 kunlik kafolat',
-        t3_text: 'Zavod nuqsoni aniqlansa, tezda yangisiga almashtirib beramiz.',
+        t1_title: '6 oylik rasmiy kafolat',
+        t1_text: 'Soat va datchiklarga to‘liq yarim yillik kafolat — ortiqcha savollarsiz tez almashtirish yoki servis.',
+        t2_title: 'Taqib ko‘rish va olganda to‘lov',
+        t2_text: 'Toshkent bo‘ylab ikkala rangni ham tanlash uchun bepul olib boramiz — taqib ko‘rib, yoqqanini naqd, karta yoki Uzum Nasiya orqali to‘laysiz.',
+        t3_title: 'O‘zbekiston bo‘ylab bepul yetkazish',
+        t3_text: 'Toshkent bo‘ylab — kuryer orqali 2 soatda, viloyatlarga — BTS Express orqali 1–2 kunda bepul.',
         video_title: 'TitanSport jonli videosharhi',
-        video_sub: 'Metall korpus va ikkala remeshokni jonli ko‘ring',
+        video_sub: 'Titan korpus, AMOLED-ekran yorqinligi va ikkala kamarni ko‘ring',
         sound_on: 'Ovozni yoqish',
         sound_off: 'Ovozni o‘chirish',
-        b1_title: 'Mustahkam po‘lat korpus',
-        b1_text: 'Kuchaytirilgan metall bezel ekranni zarba va tirnalishlardan himoya qiladi.',
-        b2_title: 'Qo‘ng‘iroq va messenjerlar',
-        b2_text: 'Rulda qo‘ng‘iroqlarga javob bering, Telegram va Instagram xabarlarini ekrandan o‘qing.',
-        b3_title: '14 kungacha quvvat',
-        b3_text: 'Kuchli batareya — 1,5–2 hafta quvvatlagichni unutasiz.',
-        b4_title: 'IP68 suvdan himoya',
-        b4_text: 'Suv, yomg‘ir, dush va mashg‘ulotlardan qo‘rqmaydi.',
+        feat_section_title: 'TitanSport ni tanlash uchun 6 sabab',
+        feat_section_sub: 'Premium materiallar, basseyn, sport va salomatlik bitta korpusda',
+        b1_title: 'Yengil va mustahkam titan korpus',
+        b1_text: 'Titan qotishmasidan ishlangan korpus zarba, tirnalish va zanglashdan qo‘rqmaydi. To‘plamda darhol 2 ta kamar: klassik kiyim uchun metall braslet va sport uchun silikon remeshok.',
+        b2_title: 'Always-On funksiyali yorqin AMOLED-ekran',
+        b2_text: 'Chuqur qora rang, silliq menyu animatsiyasi va yuqori yorqinlik — Toshkent quyoshi ostida ham vaqt va xabarlar aniq ko‘rinadi.',
+        b3_title: '3 ATM suvdan himoya — basseyn uchun mos',
+        b3_text: 'Dush qabul qilish, basseynda suzish yoki yomg‘irda yugurishdan oldin soatni yechish shart emas — germetik korpus suv va terdan ishonchli himoyalangan.',
+        b4_title: '100 dan ortiq sport rejimlari',
+        b4_text: 'Suzish, yugurish, sport zali, velosiped, futbol, yakkakurash va o‘nlab boshqa mashg‘ulotlar — kaloriya, qadam va puls zonalarini aniq hisoblaydi.',
+        b5_title: 'Puls, qon bosimi va kislorod (SpO2) datchiklari',
+        b5_text: 'Yurak urishi, arterial qon bosimi, qondagi kislorod miqdori (SpO2) va uyqu sifatini to‘g‘ridan-to‘g‘ri qo‘lingizdan nazorat qiling.',
+        b6_title: 'Bir quvvatda 10 kungacha + qo‘ng‘iroqlar',
+        b6_text: 'Har kunlik quvvatlashni unuting: batareya faol rejimda 10 kungacha yetadi, dinamik va mikrofon esa qo‘ng‘iroqlarga javob berish va xabarlarni o‘qish imkonini beradi.',
         gallery_title: 'Haqiqiy suratlar',
         gallery_sub: 'Filtrlarsiz — kattalashtirish uchun bosing',
         kit_title: 'To‘plamda nimalar bor',
-        kit1: 'TitanSport soati (Kulrang yoki Qora tanlovga)',
-        kit2: 'Korpus rangidagi metall braslet',
-        kit3: 'Sport uchun silikon remeshok',
-        kit4: 'Magnitli quvvatlagich va firma qutisi',
-        cta_kit: 'TitanSport ni 980 000 so‘mga buyurtma qilish',
-        steps_title: 'Qanday buyurtma qilinadi',
-        s1: 'Rangni tanlab tugmani bosasiz',
-        s1_text: 'Telegramda tayyor xabar bilan shaxsiy chat ochiladi',
-        s2: 'Xabarni yuborasiz',
-        s2_text: 'Soatning jonli videosini yuboramiz va manzilni aniqlaymiz',
-        s3: 'Bepul qabul qilib, tekshirgach to‘laysiz',
-        s3_text: 'Avval tekshiruv — keyin to‘lov',
-        faq_title: 'Ko‘p beriladigan savollar',
-        q1: 'Ikkala remeshok ham (metall va silikon) to‘plamda bormi?',
-        a1: 'Ha! Qutida darhol 2 ta remeshok bo‘ladi: korpus rangidagi po‘lat braslet va sport hamda kundalik kiyish uchun yumshoq silikon remeshok.',
-        q2: 'Toshkentda sotib olishdan oldin ikkala rangni ko‘rish mumkinmi?',
-        a2: 'Ha, kuryer Toshkent bo‘ylab ikkala rangni ham (Titan Kulrang va Taktik Qora) bepul olib boradi — taqib ko‘rib, yoqqanini to‘laysiz.',
-        q3: 'Soat iPhone va Android bilan ishlaydimi?',
-        a3: 'Ha, istalgan iPhone va Android smartfonlarga Bluetooth orqali bir necha daqiqada ulanadi.',
-        q4: 'Bo‘lib to‘lashga olsa bo‘ladimi?',
-        a4: 'Ha, binafsha rangli «Uzum Market’da bo‘lib to‘lashga olish» tugmasini bosing — u yerda Uzum Nasiya va 1 kunda yetkazib berish mavjud.',
-        cta_faq: 'Telegramda buyurtma rasmiylashtirish',
-        bar_delivery: '2 ta remeshok • Yetkazish 0 so‘m',
-        bar_cta: 'TG da buyurtma',
-        footer: '© 2026 Mobile Republic • Toshkent',
-        ph: '<b>{file}</b> faylini sayt papkasiga yuklang'
-      }
-    }
-  };
-</script>
-<script src="script.js" defer></script>
-</body>
-</html>
+        kit1: 'Titan korpusli TitanSport soati',
+        kit2: 'Metall braslet + silikon remeshok (2 dona)',
+        kit3: 'Magnitli quvvatlagich',
+        kit4: 'Firma qutisi va 6 oylik kaf
