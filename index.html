@@ -10,7 +10,7 @@
   <meta property="og:description" content="Металлический корпус • 3 ремешка в подарок • Звонки по Bluetooth • До 7 дней заряда">
   <meta property="og:image" content="hero.jpg">
   <link rel="icon" href="logo.png">
-  <link rel="preload" as="image" href="hero.jpg">
+  <link rel="preload" as="image" href="hero.jpg" fetchpriority="high">
   <link rel="stylesheet" href="style.css">
 
   <!-- ===== Meta Pixel Code (раскомментируйте и вставьте свой PIXEL_ID) =====
@@ -33,7 +33,7 @@
   <!-- ===== HEADER ===== -->
   <header class="header">
     <a href="/" class="logo" aria-label="Mobile Republic">
-      <img src="logo.png" alt="Mobile Republic" class="logo-img" data-media="logo">
+      <img src="logo.png" alt="Mobile Republic" class="logo-img" data-media="logo" decoding="async">
       <span class="logo-text">Mobile<b>Republic</b></span>
     </a>
     <div class="header-right">
@@ -61,7 +61,7 @@
       <p class="hero-sub" data-i18n="sub">Металлический корпус • Яркий IPS-экран • Звонки по Bluetooth и управление музыкой • Неделя без подзарядки • Сразу 3 ремешка в коробке</p>
 
       <div class="hero-media media-box">
-        <img src="hero.jpg" alt="Mobile Republic Active Sport" data-media="hero.jpg" fetchpriority="high">
+        <img src="hero.jpg" alt="Mobile Republic Active Sport" data-media="hero.jpg" fetchpriority="high" decoding="sync">
       </div>
 
       <div class="price-card">
@@ -119,7 +119,7 @@
       <p class="section-sub" data-i18n="video_sub">Посмотрите, как часы выглядят на руке и все 3 ремешка в комплекте</p>
 
       <div class="video-box media-box">
-        <video id="promoVideo" src="video.mp4" poster="hero.jpg" autoplay muted loop playsinline preload="metadata" data-media="video.mp4"></video>
+        <video id="promoVideo" src="video.mp4" poster="hero.jpg" muted loop playsinline controls preload="none" data-media="video.mp4"></video>
         <button type="button" class="sound-btn" id="soundBtn" aria-pressed="false">
           <svg class="ico ico-muted" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="m16 9 5 6M21 9l-5 6"/></svg>
           <svg class="ico ico-sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
@@ -138,7 +138,7 @@
         <!-- Фишка 1: Металлический корпус + 3 ремешка -->
         <article class="card" style="padding:0;overflow:hidden;">
           <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
-            <img src="active-feat1.jpg" alt="Металлический корпус и 3 ремешка Active Sport" loading="lazy" data-media="active-feat1.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <img src="active-feat1.jpg" alt="Металлический корпус и 3 ремешка Active Sport" loading="lazy" decoding="async" data-media="active-feat1.jpg" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div style="padding:16px;">
             <span class="num" style="display:inline-block;margin-bottom:6px;">01 • МЕТАЛЛ + 3 РЕМЕШКА</span>
@@ -150,7 +150,7 @@
         <!-- Фишка 2: Чёткий IPS-экран -->
         <article class="card" style="padding:0;overflow:hidden;">
           <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
-            <img src="active-feat2.jpg" alt="Яркий IPS-дисплей Active Sport" loading="lazy" data-media="active-feat2.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <img src="active-feat2.jpg" alt="Яркий IPS-дисплей Active Sport" loading="lazy" decoding="async" data-media="active-feat2.jpg" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div style="padding:16px;">
             <span class="num" style="display:inline-block;margin-bottom:6px;">02 • ЯРКИЙ IPS-ЭКРАН</span>
@@ -162,7 +162,7 @@
         <!-- Фишка 3: Звонки по Bluetooth + музыка и уведомления -->
         <article class="card" style="padding:0;overflow:hidden;">
           <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
-            <img src="active-feat3.jpg" alt="Звонки по Bluetooth и управление музыкой" loading="lazy" data-media="active-feat3.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <img src="active-feat3.jpg" alt="Звонки по Bluetooth и управление музыкой" loading="lazy" decoding="async" data-media="active-feat3.jpg" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div style="padding:16px;">
             <span class="num" style="display:inline-block;margin-bottom:6px;">03 • ЗВОНКИ И МУЗЫКА</span>
@@ -174,7 +174,7 @@
         <!-- Фишка 4: Влагозащита IP67 -->
         <article class="card" style="padding:0;overflow:hidden;">
           <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
-            <img src="active-feat4.jpg" alt="Влагозащита IP67 от дождя и брызг" loading="lazy" data-media="active-feat4.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <img src="active-feat4.jpg" alt="Влагозащита IP67 от дождя и брызг" loading="lazy" decoding="async" data-media="active-feat4.jpg" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div style="padding:16px;">
             <span class="num" style="display:inline-block;margin-bottom:6px;">04 • ЗАЩИТА IP67</span>
@@ -186,7 +186,7 @@
         <!-- Фишка 5: Пульс, кислород SpO2 и спорт-режимы -->
         <article class="card" style="padding:0;overflow:hidden;">
           <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
-            <img src="active-feat5.jpg" alt="Пульс, кислород и спорт-режимы" loading="lazy" data-media="active-feat5.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <img src="active-feat5.jpg" alt="Пульс, кислород и спорт-режимы" loading="lazy" decoding="async" data-media="active-feat5.jpg" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div style="padding:16px;">
             <span class="num" style="display:inline-block;margin-bottom:6px;">05 • ПУЛЬС, SpO2 И СПОРТ</span>
@@ -198,7 +198,7 @@
         <!-- Фишка 6: Неделя без подзарядки -->
         <article class="card" style="padding:0;overflow:hidden;">
           <div class="media-box" style="aspect-ratio:16/10;border-radius:0;border:none;border-bottom:1px solid #222;">
-            <img src="active-feat6.jpg" alt="Неделя работы без подзарядки" loading="lazy" data-media="active-feat6.jpg" style="width:100%;height:100%;object-fit:cover;">
+            <img src="active-feat6.jpg" alt="Неделя работы без подзарядки" loading="lazy" decoding="async" data-media="active-feat6.jpg" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div style="padding:16px;">
             <span class="num" style="display:inline-block;margin-bottom:6px;">06 • НЕДЕЛЯ АВТОНОМНОСТИ</span>
@@ -217,9 +217,9 @@
 
       <div class="gallery">
         <div class="gallery-track" id="galleryTrack">
-          <div class="slide media-box"><img src="photo1.jpg" alt="Active Sport — фото 1" loading="lazy" data-media="photo1.jpg"></div>
-          <div class="slide media-box"><img src="photo2.jpg" alt="Active Sport — фото 2" loading="lazy" data-media="photo2.jpg"></div>
-          <div class="slide media-box"><img src="photo3.jpg" alt="Active Sport — фото 3" loading="lazy" data-media="photo3.jpg"></div>
+          <div class="slide media-box"><img src="photo1.jpg" alt="Active Sport — фото 1" loading="lazy" decoding="async" data-media="photo1.jpg"></div>
+          <div class="slide media-box"><img src="photo2.jpg" alt="Active Sport — фото 2" loading="lazy" decoding="async" data-media="photo2.jpg"></div>
+          <div class="slide media-box"><img src="photo3.jpg" alt="Active Sport — фото 3" loading="lazy" decoding="async" data-media="photo3.jpg"></div>
         </div>
         <div class="dots" id="galleryDots"></div>
       </div>
