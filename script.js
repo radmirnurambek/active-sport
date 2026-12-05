@@ -448,23 +448,22 @@
     });
   });
 
-  /* ---------- Sticky bottom bar ---------- */
+ /* ---------- Sticky bottom bar ---------- */
   var bar = $('#bottomBar'), hero = $('#hero');
   var barLink = $('a', bar);
   function setBar(show) {
+    if (!bar) return;
     bar.classList.toggle('is-visible', show);
     bar.setAttribute('aria-hidden', show ? 'false' : 'true');
-    barLink.setAttribute('tabindex', show ? '0' : '-1');
+    if (barLink) barLink.setAttribute('tabindex', show ? '0' : '-1');
   }
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) {
-      setBar(!entries[0].isIntersecting);
-    }, { rootMargin: '-60px 0px 0px 0px' }).observe(hero);
-  } else {
-    window.addEventListener('scroll', function () {
-      setBar(window.scrollY > hero.offsetTop + hero.offsetHeight - 60);
-    }, { passive: true });
+  function checkBar() {
+    var threshold = hero ? (hero.offsetTop + hero.offsetHeight - 80) : 350;
+    setBar(window.scrollY > threshold);
   }
+  window.addEventListener('scroll', checkBar, { passive: true });
+  window.addEventListener('resize', checkBar, { passive: true });
+  checkBar();
 
   /* ---------- Старт ---------- */
   applyLang(lang);
